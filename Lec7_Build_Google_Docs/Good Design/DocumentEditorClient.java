@@ -52,6 +52,9 @@ class TabSpaceElement implements DocumentElement {
     }
 }
 
+// a car has a engine
+// Document has a documentElement
+// a document has one is to many relation with documentElement
 // Document class responsible for holding a collection of elements
 class Document {
     private List<DocumentElement> documentElements = new ArrayList<>();
